@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "outDir": "dist",// Carpeta de salida para los archivos compilados
+        "target": "ESnext", // Versión de JavaScript a la que se compilará
+        "strict": true, // Habilitar todas las verificaciones estrictas
+        "noEmit":true, //Para que funcione el Vitest
+        "moduleResolution": "node",
+        //"types": ["vitest"],
+    },
+    "include": ["src/**/*.ts"], // Incluir todos los archivos TypeScript en la carpeta src
+}
