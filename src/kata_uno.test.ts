@@ -16,7 +16,15 @@ Agregá soporte para números en notación científica.
 */
 
 import { describe, test, expect } from "vitest";
+import { add } from "./kata_uno";
 
 describe("add", () => {
-      test("")
+      test("Le doy números para determinar su suma", () => {
+            const result = add("1,2,3");
+            expect(result).toBe(6)
+      });
+      test("Le doy números para determinar su suma", () => {
+            const result = add("4,5,6");
+            expect(result).toBe(15)
+      });
 })
